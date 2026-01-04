@@ -4,7 +4,7 @@ import cors from 'cors';
 import auth from './routes/user.auth';
 import cookieParser from 'cookie-parser';
 import { setupSwagger } from './swagger/swagger';
-
+import postgresqlRoutes from './routes/postgresql/user.auth';
 dotenv.config();
 
 const app = express();
@@ -40,5 +40,6 @@ setupSwagger(app);
 
 // Routes
 app.use('/api/auth', auth);
+app.use('/api/postgresql/auth',postgresqlRoutes);
 
 export default app;

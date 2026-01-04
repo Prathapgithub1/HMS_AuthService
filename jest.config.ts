@@ -5,10 +5,13 @@ const config: Config = {
   collectCoverage: true,
   coverageDirectory: "coverage",
   testEnvironment: "node",
-  testMatch: ["**/__tests__/**/*.test.ts"],
+
+  testMatch: ["**/__tests__/**/*.(spec|test).ts"],
+
   transform: {
     "^.+\\.tsx?$": "ts-jest"
   },
+
   collectCoverageFrom: ["src/**/*.{ts,tsx}"],
 };
 

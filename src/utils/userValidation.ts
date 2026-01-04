@@ -5,7 +5,7 @@ const userSchema = joi.object({
     email: joi.string().email().required(),
     password: joi.string().min(6).required(),
     role: joi.string().required(),
-    phoneNumber: joi.number().integer().min(1000000000).max(9999999999).required(), // 10-digit phone
+    phoneNumber: joi.number().integer().min(1000000000).required(), // 10-digit phone
     address: joi.string().max(200).optional(),
 });
 
